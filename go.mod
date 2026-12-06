@@ -3,7 +3,7 @@ module github.com/sverrehu/rpiview
 go 1.26.1
 
 require (
-	github.com/gogpu/gg v0.52.8
+	github.com/gogpu/gg v0.52.9
 	github.com/gogpu/gogpu v0.56.0
 	github.com/sverrehu/goutils v1.0.7
 )
